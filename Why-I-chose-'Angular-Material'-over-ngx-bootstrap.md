@@ -1,4 +1,4 @@
-# <img alt="Angular Material" src="https://material.angular.io/assets/img/homepage/angular-white-transparent.svg" style="height:32px; width:32px"> OR ![ngx-bootstrap](https://valor-software.com/ngx-bootstrap/assets/images/logos/header-logo.svg)
+# <img alt="Angular Material" src="https://material.angular.io/assets/img/homepage/angular-white-transparent.svg" width="48px"> OR ![ngx-bootstrap](https://valor-software.com/ngx-bootstrap/assets/images/logos/header-logo.svg)
 
 I've yet to explore if I can use Bootstrap with 'Angular Material'. After the recent impressive optimisations by Angular team, I feel more inclined towards using 'Angular Material' as it is developed by the same team that implemented a development masterpiece; the Ivy.
 * Both, 'Angular Material' and ngx-bootstrap uses components to divide code into usable chunks (so as to avoid adding the entire library to the compiled project) (please study "tree-shaking" for angular compiler / transpiler, in order to understand in detail).
