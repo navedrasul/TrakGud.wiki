@@ -1,5 +1,4 @@
-# <img alt="Angular Material" src="https://material.angular.io/assets/img/homepage/angular-white-transparent.svg" height="48px"> OR <img alt="ngx-bootstrap" src="https://valor-software.com/ngx-bootstrap/assets/images/logos/header-logo.svg" height="35px">
-
+# 'Angular Material' OR ngx-bootstrap
 I've yet to explore if I can use Bootstrap with 'Angular Material'. After the recent impressive optimisations by Angular team, I feel more inclined towards using 'Angular Material' as it is developed by the same team that implemented a development masterpiece; the Ivy.
 * Both, 'Angular Material' and ngx-bootstrap uses components to divide code into usable chunks (so as to avoid adding the entire library to the compiled project) (please study <a href="https://blog.angular.io/version-9-of-angular-now-available-project-ivy-has-arrived-23c97b63cfa3">tree-shaking in Ivy</a>, in order to understand in detail).
 * 'Angular Material' offers a lot <b>more components</b>.
